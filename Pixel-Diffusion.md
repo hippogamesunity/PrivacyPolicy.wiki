@@ -17,5 +17,5 @@ Information collected for analytics:
 We don't share any infortation to 3rd parties (ad and analytic services are not considered as 3rd parties).
 
 ### Account deletion
-User can request account deletion inside the app or by contacting hippogames.dev@gmail.com
+Users can request account deletion inside the app or by contacting hippogames.dev@gmail.com
 

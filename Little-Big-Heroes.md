@@ -6,7 +6,7 @@
 * Name
 
 ### Data Usage
-**Little Big Heroes** collects user data to create user profiles.
+**Little Big Heroes** collects user data to create user profiles and save progress.
 
 ### Data Sharing
 **Little Big Heroes** does not share user data with third parties.
